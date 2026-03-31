@@ -21,3 +21,6 @@ were profitable — and where heavy discounting was hurting the bottom line.
 
 ## Files
 - `analysis.sql` — all SQL queries used in this project
+
+## Visualization
+🔗 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/altynay.yerzhigitova/viz/SuperstoreProfitAnalysis_17749547761770/Sheet1?publish=yes)
